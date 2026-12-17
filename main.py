@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Write a three-word production outage alert to /output/entry.txt.
+Revision: exactly three words carry the whole incident.
 
 Exactly three words before the parenthesis, at most 140 characters.
 The alert names the one tool every on-call engineer reaches for, and
